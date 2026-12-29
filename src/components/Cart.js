@@ -56,7 +56,7 @@ function Cart({ cart, removeFromCart, updateQuantity, clearCart, totalPrice }) {
       
       {orderSuccess && (
         <div className="success-message">
-          🎉 Order placed successfully! Thank you for your purchase.
+           Order placed successfully! Thank you for your purchase.
         </div>
       )}
       
